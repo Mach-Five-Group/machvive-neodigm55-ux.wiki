@@ -1,6 +1,6 @@
 # Icons
 
-Neodigm 55 ships 41 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
+Neodigm 55 ships 43 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
 unfilled, Apache-2.0). There are two ways to use them:
 
 - **Pure CSS, with `icons.css`.** No JavaScript and no component. Put an icon on any
@@ -96,6 +96,41 @@ beside it to choose the icon; on its own it draws nothing.
 A `.n55-icon` is an inline block, `--n55-icon-size` square (default `24px`), and takes
 `currentColor`.
 
+### A two-state caret
+
+`arrow-drop-down` ▾ and `arrow-drop-up` ▴ are a pair, for a disclosure, a dropdown or
+a sortable column. Let the state the page already keeps choose between them:
+
+```css
+/* A two-state caret: down while closed, up while open. No JavaScript beyond
+   whatever already sets aria-expanded on the button. */
+.disclosure::after {
+  content: "";
+  display: inline-block;
+  inline-size: 24px;
+  block-size: 24px;
+  background-color: currentColor;
+  -webkit-mask: var(--n55-icon-arrow-drop-down) center / contain no-repeat;
+  mask: var(--n55-icon-arrow-drop-down) center / contain no-repeat;
+}
+.disclosure[aria-expanded="true"]::after {
+  -webkit-mask-image: var(--n55-icon-arrow-drop-up);
+  mask-image: var(--n55-icon-arrow-drop-up);
+}
+```
+
+With the classes, switch the glyph instead:
+
+```html
+<button class="disclosure" aria-expanded="false">
+  Details <span class="n55-icon n55-icon-arrow-drop-down"></span>
+</button>
+```
+
+```css
+.disclosure[aria-expanded="true"] .n55-icon { --n55-glyph: var(--n55-icon-arrow-drop-up); }
+```
+
 ### Accessibility
 
 An icon drawn by CSS is invisible to a screen reader. That is right for decoration,
@@ -170,7 +205,7 @@ either spelling:
 <neodigm-icon class="material-symbols-outlined">dark_mode</neodigm-icon>
 ```
 
-The font has thousands of icons and this set has 41, so check the names you use
+The font has thousands of icons and this set has 43, so check the names you use
 against the list below.
 
 ## `<neodigm-acticon>`
@@ -199,6 +234,8 @@ theme's ink colour, which stays readable on every theme.
 
 | | | | |
 | --- | --- | --- | --- |
+| `arrow-drop-down` | `file-export` | `mic` | `send` |
+| `arrow-drop-up` | `file-open` | `mic-off` | `settings` |
 | `cached` | `file-present` | `more-horiz` | `stars` |
 | `chat` | `files` | `more-vert` | `stop-circle` |
 | `chat-bubble` | `flash-on` | `near-me` | `toggle-off` |
@@ -208,8 +245,6 @@ theme's ink colour, which stays readable on every theme.
 | `delete` | `history` | `notifications-unread` | `wifi` |
 | `document-search` | `keep` | `play-circle` | `wifi-off` |
 | `download` | `light-mode` | `search` |  |
-| `file-export` | `mic` | `send` |  |
-| `file-open` | `mic-off` | `settings` |  |
 
 Underscores work too (`dark_mode`), so the original's markup needs no edits.
 
