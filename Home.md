@@ -57,6 +57,11 @@ One sweep moves across all four. Adopting Neodigm never means adopting a framewo
 | `<neodigm-sodapop>` | Popups from `<template>` elements, modal or not |
 | `<neodigm-side-dish>` | A scrollable panel that slides in over its container |
 | `<neodigm-poptart>` | A floating surface beside the element that opened it |
+| `<neodigm-icon>` | An icon drawn from CSS, with no icon font |
+| `<neodigm-acticon>` | A round, themed icon button |
+
+**Icons without any component:** `icons.css` puts the same 41 icons on any element
+with CSS alone. See [[Icons]].
 
 Each has its own import subpath, so you can take one without the rest. The
 [README](https://github.com/Mach-Five-Group/machvive-neodigm55-ux#readme) carries the
