@@ -60,7 +60,7 @@ One sweep moves across all four. Adopting Neodigm never means adopting a framewo
 | `<neodigm-icon>` | An icon drawn from CSS, with no icon font |
 | `<neodigm-acticon>` | A round, themed icon button |
 
-**Icons without any component:** `icons.css` puts the same 43 icons on any element
+**Icons without any component:** `icons.css` puts the same 44 icons on any element
 with CSS alone. See [[Icons]].
 
 Each has its own import subpath, so you can take one without the rest. The

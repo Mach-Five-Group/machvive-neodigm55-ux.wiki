@@ -1,6 +1,6 @@
 # Icons
 
-Neodigm 55 ships 43 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
+Neodigm 55 ships 44 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
 unfilled, Apache-2.0). There are two ways to use them:
 
 - **Pure CSS, with `icons.css`.** No JavaScript and no component. Put an icon on any
@@ -205,7 +205,7 @@ either spelling:
 <neodigm-icon class="material-symbols-outlined">dark_mode</neodigm-icon>
 ```
 
-The font has thousands of icons and this set has 43, so check the names you use
+The font has thousands of icons and this set has 44, so check the names you use
 against the list below.
 
 ## `<neodigm-acticon>`
@@ -234,17 +234,17 @@ theme's ink colour, which stays readable on every theme.
 
 | | | | |
 | --- | --- | --- | --- |
-| `arrow-drop-down` | `file-export` | `mic` | `send` |
-| `arrow-drop-up` | `file-open` | `mic-off` | `settings` |
-| `cached` | `file-present` | `more-horiz` | `stars` |
-| `chat` | `files` | `more-vert` | `stop-circle` |
-| `chat-bubble` | `flash-on` | `near-me` | `toggle-off` |
-| `close` | `folder-open` | `no-sound` | `toggle-on` |
-| `close-small` | `fullscreen` | `note-stack` | `tune` |
-| `dark-mode` | `fullscreen-exit` | `notifications` | `upload` |
-| `delete` | `history` | `notifications-unread` | `wifi` |
-| `document-search` | `keep` | `play-circle` | `wifi-off` |
-| `download` | `light-mode` | `search` |  |
+| `arrow-drop-down` | `emergency-home` | `light-mode` | `search` |
+| `arrow-drop-up` | `file-export` | `mic` | `send` |
+| `cached` | `file-open` | `mic-off` | `settings` |
+| `chat` | `file-present` | `more-horiz` | `stars` |
+| `chat-bubble` | `files` | `more-vert` | `stop-circle` |
+| `close` | `flash-on` | `near-me` | `toggle-off` |
+| `close-small` | `folder-open` | `no-sound` | `toggle-on` |
+| `dark-mode` | `fullscreen` | `note-stack` | `tune` |
+| `delete` | `fullscreen-exit` | `notifications` | `upload` |
+| `document-search` | `history` | `notifications-unread` | `wifi` |
+| `download` | `keep` | `play-circle` | `wifi-off` |
 
 Underscores work too (`dark_mode`), so the original's markup needs no edits.
 
