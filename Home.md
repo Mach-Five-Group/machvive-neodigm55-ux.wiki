@@ -59,9 +59,13 @@ One sweep moves across all four. Adopting Neodigm never means adopting a framewo
 | `<neodigm-poptart>` | A floating surface beside the element that opened it |
 | `<neodigm-icon>` | An icon drawn from CSS, with no icon font |
 | `<neodigm-acticon>` | A round, themed icon button |
+| `<neodigm-conductor>` | Draws nothing: wires the shake, type-on and notify triggers. See [[Conductor Effects\|Conductor-Effects]] |
 
 **Icons without any component:** `icons.css` puts the same 44 icons on any element
 with CSS alone. See [[Icons]].
+
+**Effects on any element:** shake it, count a number up, type text on, or show a
+system notification, from markup or JavaScript. See [[Conductor Effects|Conductor-Effects]].
 
 Each has its own import subpath, so you can take one without the rest. The
 [README](https://github.com/Mach-Five-Group/machvive-neodigm55-ux#readme) carries the
@@ -104,7 +108,7 @@ The original is still here, and still works:
 - [CodePen](https://codepen.io/neodigm24/pen/oNGqzyO)
 
 **The declarative spirit carried over.** `data-n55-toast`, `data-n55-tulip`,
-`data-n55-sodapop-id` and the Poptart triggers all work as they did — add a tag to
+`data-n55-sodapop-id`, the Poptart triggers and `data-n55-typeon-click`/`-hover` all work as they did (the typeon triggers need one `<neodigm-conductor>` on the page) — add a tag to
 your HTML, no JavaScript required.
 
 What changed, and why, is documented per component in the README. The short version:
