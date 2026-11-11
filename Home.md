@@ -126,6 +126,7 @@ events, and several long-standing defects were fixed rather than carried across.
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@machfivetechchicago/machvive-neodigm55-ux">npm</a> ·
+  <a href="https://npmx.dev/~machfivetech">All MachFiveTech packages</a> ·
   <a href="https://github.com/Mach-Five-Group/machvive-neodigm55-ux">Repository</a> ·
   Apache-2.0 © MachFiveTech Chicago
 </p>
