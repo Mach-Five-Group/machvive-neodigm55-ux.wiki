@@ -1,6 +1,6 @@
 # Icons
 
-Neodigm 55 ships 44 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
+Neodigm 55 ships 45 icons, Google's Material Symbols (Outlined, 24dp, weight 400,
 unfilled, Apache-2.0). There are two ways to use them:
 
 - **Pure CSS, with `icons.css`.** No JavaScript and no component. Put an icon on any
@@ -205,7 +205,7 @@ either spelling:
 <neodigm-icon class="material-symbols-outlined">dark_mode</neodigm-icon>
 ```
 
-The font has thousands of icons and this set has 44, so check the names you use
+The font has thousands of icons and this set has 45, so check the names you use
 against the list below.
 
 ## `<neodigm-acticon>`
@@ -234,19 +234,21 @@ theme's ink colour, which stays readable on every theme.
 
 | | | | |
 | --- | --- | --- | --- |
-| `arrow-drop-down` | `emergency-home` | `light-mode` | `search` |
-| `arrow-drop-up` | `file-export` | `mic` | `send` |
-| `cached` | `file-open` | `mic-off` | `settings` |
-| `chat` | `file-present` | `more-horiz` | `stars` |
-| `chat-bubble` | `files` | `more-vert` | `stop-circle` |
-| `close` | `flash-on` | `near-me` | `toggle-off` |
-| `close-small` | `folder-open` | `no-sound` | `toggle-on` |
-| `dark-mode` | `fullscreen` | `note-stack` | `tune` |
-| `delete` | `fullscreen-exit` | `notifications` | `upload` |
-| `document-search` | `history` | `notifications-unread` | `wifi` |
-| `download` | `keep` | `play-circle` | `wifi-off` |
+| `arrow-drop-down` | `emergency-home` | `mic` | `settings` |
+| `arrow-drop-up` | `file-export` | `mic-off` | `stars` |
+| `cached` | `file-open` | `more-horiz` | `stop-circle` |
+| `casino` | `file-present` | `more-vert` | `toggle-off` |
+| `chat` | `files` | `near-me` | `toggle-on` |
+| `chat-bubble` | `flash-on` | `no-sound` | `tune` |
+| `close` | `folder-open` | `note-stack` | `upload` |
+| `close-small` | `fullscreen` | `notifications` | `wifi` |
+| `dark-mode` | `fullscreen-exit` | `notifications-unread` | `wifi-off` |
+| `delete` | `history` | `play-circle` |  |
+| `document-search` | `keep` | `search` |  |
+| `download` | `light-mode` | `send` |  |
 
-Underscores work too (`dark_mode`), so the original's markup needs no edits.
+Underscores work too (`dark_mode`), so the original's markup needs no edits. Material names
+an icon by its use, not its look, so the dice is `casino`.
 
 The set is kept identical to the one in `machvive-chat-syncopation`, where new icons
 are added. To ask for one, [open an issue](https://github.com/Mach-Five-Group/machvive-neodigm55-ux/issues).

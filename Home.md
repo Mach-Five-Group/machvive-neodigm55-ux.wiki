@@ -61,7 +61,7 @@ One sweep moves across all four. Adopting Neodigm never means adopting a framewo
 | `<neodigm-acticon>` | A round, themed icon button |
 | `<neodigm-conductor>` | Draws nothing: wires the shake, type-on and notify triggers. See [[Conductor Effects\|Conductor-Effects]] |
 
-**Icons without any component:** `icons.css` puts the same 44 icons on any element
+**Icons without any component:** `icons.css` puts the same 45 icons on any element
 with CSS alone. See [[Icons]].
 
 **Effects on any element:** shake it, count a number up, type text on, or show a
