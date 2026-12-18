@@ -60,12 +60,17 @@ One sweep moves across all four. Adopting Neodigm never means adopting a framewo
 | `<neodigm-icon>` | An icon drawn from CSS, with no icon font |
 | `<neodigm-acticon>` | A round, themed icon button |
 | `<neodigm-conductor>` | Draws nothing: wires the shake, type-on and notify triggers. See [[Conductor Effects\|Conductor-Effects]] |
+| `<neodigm-legit>` | Draws nothing: runs sign-up, sign-in and route guards for any router. See [[Auth Flow\|Auth-Flow]] |
 
 **Icons without any component:** `icons.css` puts the same 45 icons on any element
 with CSS alone. See [[Icons]].
 
 **Effects on any element:** shake it, count a number up, type text on, or show a
 system notification, from markup or JavaScript. See [[Conductor Effects|Conductor-Effects]].
+
+**Self-serve sign-in for a SaaS app:** splash, sign up, verify, sign in, forgot
+password and home, with the routes built in, driving Navigo or any router. See
+[[Auth Flow|Auth-Flow]].
 
 Each has its own import subpath, so you can take one without the rest. The
 [README](https://github.com/Mach-Five-Group/machvive-neodigm55-ux#readme) carries the
@@ -115,6 +120,9 @@ What changed, and why, is documented per component in the README. The short vers
 the components render their own markup instead of requiring it on the page, styling
 is scoped to a shadow root instead of global classes, the callbacks became cancelable
 events, and several long-standing defects were fixed rather than carried across.
+
+`mvvLegit` is now `<neodigm-legit>`; [[Auth Flow|Auth-Flow]] ends with a table from
+each old call to its replacement.
 
 ---
 
